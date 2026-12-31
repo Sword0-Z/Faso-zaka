@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="21.0.0" type="device">
+  <diagram name="Propriétaire" id="page-1">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Module Propriétaire (gestion de ses biens)" style="swimlane;startSize=40;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontStyle=1;fontSize=16;strokeWidth=3;rounded=1;arcSize=3;swimlaneLine=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="1150" height="1000" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Propriétaire" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#8FC1B0;strokeColor=#0B3B36;fontColor=#0B3B36;fontStyle=1;fontSize=12;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="100" y="480" width="60" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="Administrateur /&#xa;Gestionnaire" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#5B6B68;fontColor=#5B6B68;fontStyle=1;fontSize=12;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1520" y="650" width="60" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Se connecter" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="90" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="Lister mes biens&#xa;(uniquement les siens)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="190" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="Créer un bien" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="310" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="Dupliquer un bien (S)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="420" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="Enregistrer en brouillon" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="530" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="Soumettre pour validation&#xa;(statut « en attente »)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="640" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="Modifier un bien" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="760" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="Archiver un bien" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="870" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="Saisir les informations&#xa;(titre, prix, caution, quartier)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="90" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="Renseigner typologie et&#xa;standing (si logement)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="180" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="Renseigner surface et statut&#xa;lotie / non lotie (si terrain)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="270" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="Saisir les caractéristiques&#xa;complémentaires (JSON)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="360" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="Envoyer 1 à 8 photos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="450" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="Positionner le bien&#xa;(pin GPS / ma position)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="540" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" value="Générer le Code Zaka" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="740" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" value="Donner le consentement d'affichage&#xa;de la position du bien" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="850" width="270" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" value="Valider ou rejeter le bien&#xa;(voir diagramme Administrateur)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E4F1EC;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="640" width="250" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="3" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="23" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="3" target="6" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="24" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="3" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="25" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="3" target="9" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="26" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="3" target="10" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="27" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="3" target="11" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="28" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="3" target="12" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="29" value="" style="endArrow=none;html=1;strokeColor=#0B3B36;strokeWidth=1.5;" edge="1" source="4" target="21" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="30" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="7" target="13" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="31" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="7" target="16" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="32" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="7" target="17" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="33" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="7" target="18" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="34" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="7" target="19" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="35" value="«include»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="7" target="20" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="36" value="«extend»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="14" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="37" value="«extend»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="15" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="38" value="«extend»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="8" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="39" value="«déclenche»" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#0B3B36;fontColor=#0B3B36;fontSize=11;fontStyle=2;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" source="10" target="21" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="40" value="Sources : cahier v3.0, §3.1 (rôle propriétaire), §6.2 (BIE-01 à BIE-11). Un bien soumis exige une position GPS et au moins une photo ; le propriétaire n'accède qu'à ses biens." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#5B6B68;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="300" y="1070" width="1150" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

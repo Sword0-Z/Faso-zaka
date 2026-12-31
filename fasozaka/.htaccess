@@ -1,0 +1,16 @@
+# FasoZaka — Protection de la racine du projet (Apache / WampServer)
+# Seul le dossier public/ est servi ; .env, app/, database/, uploads/, storage/ sont inaccessibles.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/ [L,R=302]
+    RewriteCond %{REQUEST_URI} !/public/
+    RewriteRule ^(.*)$ - [F,L]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+    <FilesMatch "^\.|\.(sql|md|ini|log|lock|verrou|docx|pdf|drawio|zip)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>

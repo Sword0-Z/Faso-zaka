@@ -1,0 +1,7 @@
+.env
+storage/*
+!storage/.htaccess
+uploads/*
+!uploads/.htaccess
+fasozaka.zip
+.claude/

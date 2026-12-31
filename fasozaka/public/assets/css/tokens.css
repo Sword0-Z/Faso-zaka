@@ -1,0 +1,103 @@
+/**
+ * FasoZaka — Design System « Sahel Modernism »
+ * tokens.css : variables globales (couleurs, typographie, arrondis, ombres)
+ * Toutes les autres feuilles de style consomment exclusivement ces variables.
+ */
+
+:root {
+  /* ---------------------------------------------------------------------------
+     1. Palette chromatique sahélienne (charte officielle)
+     --------------------------------------------------------------------------- */
+  --zk-vert-profond: #062B28;     /* Navbar, titres majeurs, fonds institutionnels */
+  --zk-vert: #0B3B36;             /* Vert forêt, encadrements */
+  --zk-vert-survol: #0F4F48;      /* Survol des surfaces sombres */
+  --zk-menthe: #8FC1B0;           /* Boutons d'action, accents */
+  --zk-menthe-survol: #7BB3A0;    /* Survol bouton menthe */
+  --zk-menthe-clair: #E4F1EC;     /* Pastilles, réassurance */
+  --zk-creme: #FBF8F3;            /* Fond de page (sable sahélien) */
+  --zk-creme-fonce: #F3EFE7;      /* Bandeaux alternés, champs neutres */
+  --zk-blanc: #FFFFFF;            /* Cartes, conteneurs */
+
+  /* Texte et filets */
+  --zk-texte: #1B2B29;            /* Texte principal (contraste WCAG AA) */
+  --zk-texte-doux: #5B6B68;       /* Sous-titres, libellés secondaires */
+  --zk-texte-pale: #8A9895;       /* Mentions, métadonnées */
+  --zk-texte-inverse: #FFFFFF;    /* Texte sur fond sombre */
+  --zk-texte-sur-vert: #C5DDD6;   /* Texte secondaire sur vert profond */
+  --zk-bordure: #E5E8E4;          /* Séparations discrètes */
+  --zk-bordure-forte: #D3D9D5;    /* Champs, contours appuyés */
+
+  /* Statuts sémantiques métier */
+  --zk-succes: #2E7D5B;           /* Validé, actif */
+  --zk-succes-fond: #E8F5EE;
+  --zk-danger: #B3382C;           /* Alerte, rejet, GPS > 300 m */
+  --zk-danger-fond: #FDECEA;
+  --zk-alerte: #D9822B;           /* En attente */
+  --zk-alerte-fond: #FEF3E8;
+  --zk-info: #1D6F8A;             /* En cours */
+  --zk-info-fond: #E7F3F7;
+  --zk-etoile: #E0A526;           /* Notes et étoiles */
+
+  /* Moyens de paiement (couleurs officielles) */
+  --zk-orange-money: #FF6600;
+  --zk-moov-money: #0070BA;
+
+  /* ---------------------------------------------------------------------------
+     2. Typographie (Plus Jakarta Sans pour les titres, Inter pour le corps)
+     --------------------------------------------------------------------------- */
+  --zk-police: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --zk-police-titre: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --zk-police-code: "JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, monospace;
+
+  /* ---------------------------------------------------------------------------
+     3. Arrondis
+     --------------------------------------------------------------------------- */
+  --zk-radius-sm: 6px;
+  --zk-radius-champ: 10px;
+  --zk-radius-carte: 16px;
+  --zk-radius-modale: 20px;
+  --zk-radius-pilule: 9999px;
+
+  /* ---------------------------------------------------------------------------
+     4. Ombres portées
+     --------------------------------------------------------------------------- */
+  --zk-ombre-sm: 0 2px 8px rgba(6, 43, 40, 0.04);
+  --zk-ombre: 0 4px 16px rgba(6, 43, 40, 0.07);
+  --zk-ombre-lg: 0 12px 32px rgba(6, 43, 40, 0.12);
+  --zk-ombre-modale: 0 20px 48px rgba(6, 43, 40, 0.22);
+
+  /* ---------------------------------------------------------------------------
+     5. Transitions et dimensions
+     --------------------------------------------------------------------------- */
+  --zk-transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --zk-hauteur-nav: 76px;
+  --zk-hauteur-demo: 38px;
+  --zk-max-width: 1280px;
+}
+
+/* -----------------------------------------------------------------------------
+   Mode « Données réduites » (bande passante sahélienne)
+   Supprime ombres, animations et masque les images décoratives.
+   ----------------------------------------------------------------------------- */
+body.mode-donnees-reduites {
+  --zk-ombre-sm: none;
+  --zk-ombre: none;
+  --zk-ombre-lg: none;
+}
+
+body.mode-donnees-reduites *,
+body.mode-donnees-reduites *::before,
+body.mode-donnees-reduites *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Les images restent toujours visibles (seules ombres et animations sont retirées) */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

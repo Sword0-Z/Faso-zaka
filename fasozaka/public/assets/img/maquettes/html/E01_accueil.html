@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FasoZaka — Plateforme Immobilière &amp; Cadastrale Certifiée du Burkina Faso</title>
+<!-- Google Fonts: Plus Jakarta Sans & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration verbatim -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary": "#ffffff",
+            "outline": "#717977",
+            "surface-container-low": "#f6f3ee",
+            "secondary-fixed-dim": "#a2cfc8",
+            "on-tertiary-container": "#669787",
+            "surface-variant": "#e5e2dd",
+            "on-background": "#1c1c19",
+            "tertiary-container": "#002c22",
+            "on-tertiary-fixed": "#002019",
+            "tertiary": "#00150f",
+            "surface-container": "#f0ede9",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary": "#ffffff",
+            "secondary-fixed": "#beece4",
+            "inverse-surface": "#31302d",
+            "inverse-on-surface": "#f3f0eb",
+            "on-tertiary": "#ffffff",
+            "surface-container-high": "#ebe8e3",
+            "secondary": "#3b6660",
+            "on-tertiary-fixed-variant": "#1d4f42",
+            "secondary-container": "#bbe9e1",
+            "error": "#ba1a1a",
+            "primary": "#001412",
+            "inverse-primary": "#aacec9",
+            "primary-fixed": "#c5eae5",
+            "on-surface-variant": "#414847",
+            "outline-variant": "#c1c8c6",
+            "on-secondary-container": "#3f6a64",
+            "surface-tint": "#436461",
+            "on-surface": "#1c1c19",
+            "surface-dim": "#dcdad5",
+            "on-primary-fixed": "#00201d",
+            "tertiary-fixed-dim": "#9ed1c0",
+            "on-secondary-fixed": "#00201d",
+            "surface-bright": "#fcf9f4",
+            "surface-container-highest": "#e5e2dd",
+            "on-secondary-fixed-variant": "#224e48",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#baeddb",
+            "on-primary-fixed-variant": "#2b4c49",
+            "error-container": "#ffdad6",
+            "on-primary-container": "#71948f",
+            "background": "#fcf9f4",
+            "primary-container": "#062b28",
+            "surface": "#fcf9f4",
+            "primary-fixed-dim": "#aacec9",
+            "on-error": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2.5rem",
+            "gutter-mobile": "1rem",
+            "margin": "3rem",
+            "space-lg": "1.5rem",
+            "margin-mobile": "1.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "headline-xl-mobile": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .topo-pattern {
+      background-image: radial-gradient(rgba(143, 193, 176, 0.12) 1px, transparent 1px), radial-gradient(rgba(143, 193, 176, 0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+    }
+  </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-fixed selection:text-primary">
+<!-- ==========================================
+       SHARED COMPONENT: TopNavBar (Exact JSON Binding)
+       ========================================== -->
+<header class="bg-surface-container-lowest dark:bg-surface-container-low docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex justify-between items-center w-full px-gutter max-w-7xl mx-auto h-20">
+<!-- Brand Logo Anchor -->
+<a class="flex items-center gap-3 active:scale-[0.98] transition-transform duration-150" href="#">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-secondary-fixed shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">roofing</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed font-bold tracking-tight">FasoZaka</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider -mt-1">Cadastre &amp; Habitat BF</span>
+</div>
+</a>
+<!-- Desktop Navigation Links (Intent mapping: Accueil is Active) -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-secondary dark:text-secondary-fixed border-b-2 border-secondary font-label-lg text-label-lg pb-1 active:scale-[0.98] transition-transform duration-150" href="#">Accueil</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-150" href="#catalogue">Catalogue des biens</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-150" href="#carte">Carte interactive</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-150" href="#actualites">Actualités</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg transition-colors hover:text-secondary dark:hover:text-secondary-fixed duration-150" href="#equipe">Équipe</a>
+</nav>
+<!-- Trailing Action Cluster -->
+<div class="flex items-center gap-3">
+<!-- Low-Data Mode Toggle for Sahelian Bandwidth -->
+<button class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-outline-variant text-on-surface-variant hover:text-secondary hover:border-secondary transition-colors text-label-sm font-label-sm" id="data-saver-btn" title="Mode Données réduites">
+<span class="material-symbols-outlined text-secondary text-sm">data_saver_on</span>
+<span>Données réduites</span>
+</button>
+<!-- Trailing Secondary Action -->
+<a class="hidden lg:inline-flex items-center justify-center font-label-lg text-label-lg text-secondary px-5 py-2.5 rounded-full border border-outline-variant hover:bg-surface-container-low transition-colors duration-150 active:scale-[0.98]" href="#deposer">
+          Déposer une annonce
+        </a>
+<!-- Trailing Primary Action -->
+<a class="inline-flex items-center justify-center font-label-lg text-label-lg text-primary font-bold bg-secondary-fixed hover:bg-secondary-fixed-dim px-5 py-2.5 rounded-full shadow-sm hover:shadow transition-all duration-150 active:scale-[0.98]" href="#connexion">
+          Connexion / S'inscrire
+        </a>
+</div>
+</div>
+</header>
+<!-- ==========================================
+       HERO SECTION (Sahel Modernism - Deep Green)
+       ========================================== -->
+<section class="relative bg-primary-container text-on-primary pt-16 pb-28 md:pt-20 md:pb-36 overflow-hidden topo-pattern">
+<!-- Ambient glow decorative cadastre lines -->
+<div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-secondary-container opacity-10 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-secondary-fixed-dim opacity-10 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-gutter relative z-10">
+<!-- Authority pill tag -->
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-secondary-container/20 border border-secondary-fixed/30 text-secondary-fixed mb-6">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span>
+<span class="font-label-sm text-label-sm tracking-wide">Infrastructure Foncière Souveraine — Burkina Faso</span>
+</div>
+<!-- Main Headline with Mint Highlight -->
+<h1 class="font-headline-xl text-headline-xl text-on-primary max-w-4xl tracking-tight mb-6">
+        Un logement <span class="text-secondary-fixed underline decoration-secondary decoration-4 underline-offset-8">vrai</span>, une adresse vraie, un paiement sûr.
+      </h1>
+<!-- Engaging Subtitle -->
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl leading-relaxed mb-10">
+        La première plateforme certifiée par le Code Zaka au Burkina Faso. Chaque bien inspecté avec visite vidéo géolocalisée par nos agents accrédités à Ouagadougou et Bobo-Dioulasso.
+      </p>
+<!-- Trust Badges Cluster -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl">
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/10 backdrop-blur-md border border-outline-variant/30">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-primary-container font-bold text-sm">
+<span class="material-symbols-outlined text-base">verified</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-primary font-bold">+3 400 biens vérifiés</div>
+<div class="font-label-sm text-label-sm text-surface-variant">Conformes Cadastre National</div>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/10 backdrop-blur-md border border-outline-variant/30">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-primary-container font-bold text-sm">
+<span class="material-symbols-outlined text-base">pin_drop</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-primary font-bold">Certification géocodée</div>
+<div class="font-label-sm text-label-sm text-surface-variant">Coordonnées GPS infalsifiables</div>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container-lowest/10 backdrop-blur-md border border-outline-variant/30">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-primary-container font-bold text-sm">
+<span class="material-symbols-outlined text-base">shield_with_heart</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-primary font-bold">Séquestre 100% garanti</div>
+<div class="font-label-sm text-label-sm text-surface-variant">Fonds bloqués jusqu'aux clés</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       FLOATING SEARCH CONSOLE (Overlapping Hero)
+       ========================================== -->
+<section class="relative -mt-16 sm:-mt-20 z-30 max-w-7xl mx-auto px-gutter">
+<div class="bg-surface-container-lowest rounded-2xl p-4 sm:p-6 shadow-xl border border-outline-variant/40">
+<!-- Tabs (Location vs Vente) -->
+<div class="flex items-center gap-2 mb-6 border-b border-surface-variant pb-3">
+<button class="px-6 py-2 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary transition-all shadow-sm">
+          Location
+        </button>
+<button class="px-6 py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all">
+          Vente
+        </button>
+<div class="ml-auto hidden md:flex items-center gap-2 text-label-sm font-label-sm text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Index cadastral mis à jour il y a 12 min</span>
+</div>
+</div>
+<!-- Filters Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
+<!-- Category selector -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1.5 font-medium">Catégorie de bien</label>
+<div class="relative">
+<select class="w-full h-12 pl-3.5 pr-8 bg-surface-bright rounded-xl border border-outline-variant/80 font-body-sm text-body-sm text-on-surface focus:ring-2 focus:ring-secondary focus:border-secondary transition-all">
+<option>Villa contemporaine</option>
+<option>Appartement F3/F4</option>
+<option>Terrain nu borné</option>
+<option>Mini-villa clôturée</option>
+</select>
+</div>
+</div>
+<!-- Quartier selector -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1.5 font-medium">Quartier burkinabè</label>
+<div class="relative">
+<select class="w-full h-12 pl-3.5 pr-8 bg-surface-bright rounded-xl border border-outline-variant/80 font-body-sm text-body-sm text-on-surface focus:ring-2 focus:ring-secondary focus:border-secondary transition-all">
+<option>Ouaga 2000</option>
+<option>Koulouba</option>
+<option>Zogona</option>
+<option>Gounghin</option>
+<option>Dassasgho</option>
+<option>Bobo Bindougousso</option>
+<option>Somgandé</option>
+</select>
+</div>
+</div>
+<!-- Budget selector -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1.5 font-medium">Tranche budgétaire</label>
+<div class="relative">
+<select class="w-full h-12 pl-3.5 pr-8 bg-surface-bright rounded-xl border border-outline-variant/80 font-body-sm text-body-sm text-on-surface focus:ring-2 focus:ring-secondary focus:border-secondary transition-all">
+<option>75 000 FCFA - 350 000 FCFA / mois</option>
+<option>350 000 FCFA - 800 000 FCFA / mois</option>
+<option>+ 800 000 FCFA / mois</option>
+<option>Achat : 10M - 35M FCFA</option>
+<option>Achat : + 35M FCFA</option>
+</select>
+</div>
+</div>
+<!-- Search CTA -->
+<div>
+<button class="w-full h-12 rounded-full bg-secondary hover:bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-xl">search</span>
+<span>Trouver un bien</span>
+</button>
+</div>
+</div>
+<!-- Quick Micro-tags -->
+<div class="mt-4 pt-3 flex flex-wrap items-center gap-2 text-label-sm font-label-sm text-on-surface-variant">
+<span class="font-medium text-on-surface">Recherches fréquentes :</span>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-secondary hover:bg-secondary-fixed/30 transition-colors" href="#">Cour unique Ouaga 2000</a>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-secondary hover:bg-secondary-fixed/30 transition-colors" href="#">Parcelle titrée Bobo</a>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-secondary hover:bg-secondary-fixed/30 transition-colors" href="#">F3 meublé Zone du Bois</a>
+<a class="px-2.5 py-1 rounded-full bg-surface-container text-secondary hover:bg-secondary-fixed/30 transition-colors" href="#">Forage &amp; Solaire</a>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       4 PILLARS OF TRUST (Bandeau de Réassurance)
+       ========================================== -->
+<section class="py-16 md:py-24 max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<div class="font-label-md text-label-md text-secondary font-bold uppercase tracking-wider mb-2">Standards Institutionnels</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">L'assurance d'une transaction sans surprise</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Notre protocole technologique et juridique garantit la protection totale des acquéreurs et locataires.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Pilier 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/50 hover:border-secondary hover:shadow-lg transition-all">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed/40 text-primary-container flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-2xl font-bold">explore</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Code Zaka géocodé</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Chaque parcelle et parcelle bâtie est identifiée avec une précision GPS métrique infalsifiable indexée au cadastre national.
+        </p>
+</div>
+<!-- Pilier 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/50 hover:border-secondary hover:shadow-lg transition-all">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed/40 text-primary-container flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-2xl font-bold">videocam</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Visites vidéo certifiées</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Rapport vidéo immersif 4K filmé et validé sur site par un agent assermenté FasoZaka dans les dernières 48 heures.
+        </p>
+</div>
+<!-- Pilier 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/50 hover:border-secondary hover:shadow-lg transition-all">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed/40 text-primary-container flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-2xl font-bold">account_balance_wallet</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Séquestre &amp; Mobile Money</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Fonds consignés sous compte séquestre notarial (Orange Money, Moov Money, Virement) jusqu'à la remise physique des clés.
+        </p>
+</div>
+<!-- Pilier 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/50 hover:border-secondary hover:shadow-lg transition-all">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed/40 text-primary-container flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-2xl font-bold">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Zéro fausse annonce</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          100% des titres de propriété et attestations d'attribution vérifiés rigoureusement auprès des services domaniaux.
+        </p>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SECTION: BIENS RÉCENTS VÉRIFIÉS
+       ========================================== -->
+<section class="py-16 bg-surface-container-low border-y border-outline-variant/30" id="catalogue">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<div class="flex items-center gap-2 text-secondary font-label-md text-label-md font-bold uppercase tracking-wider mb-1">
+<span class="material-symbols-outlined text-sm">inventory_2</span>
+<span>Sélection Certifiée Récente</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Biens récents contrôlés sur le terrain</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Audit physique et juridique complet effectué avant publication.</p>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:text-secondary font-semibold group transition-colors" href="#catalogue-complet">
+<span>Voir tout le catalogue (3 412 biens)</span>
+<span class="material-symbols-outlined text-base group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Property Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- BIEN 1 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/50 hover:shadow-xl hover:border-secondary transition-all flex flex-col group">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern luxury duplex villa in Ouaga 2000 Burkina Faso featuring Sahelian architectural lines, cream earth tones, large tinted windows, lush private garden with swimming pool under bright midday sunshine, captured with crisp institutional architectural photography and rich soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6itBFl-c1qQLOT4pPW1E8ErbdEqItNt2ZAa1L_EGgNZ-85s07n5qTuC4tB5vsbANQrF3EJvanc8UjyKvH6e4c0yPXmW6R3DwyvwB8JGsX1LRHdf1N5JwLQlpX_c9h8Kq2ADhfFRtpSm-_iUXTUjdSAweM7pinNtOJR755GZBVDvB9uE7SMHhyHUfn_HyEm13K2GijRc1f-hwIWfBDupxME0s6JQ-c4uIEAl53ovPISuhsGKd10Ajb_pU7z6n5Fi0nhmggFwfBOsEv"/>
+<!-- Badges overlay -->
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary">
+<span class="material-symbols-outlined text-xs text-secondary-fixed">videocam</span>
+<span>Visite vidéo 4K validée</span>
+</span>
+</div>
+<!-- Trust Score Badge -->
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-primary font-bold shadow-sm">
+              Score 98/100
+            </div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<!-- Cadastral Tag -->
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mb-2">
+<span class="font-mono bg-surface-container px-2 py-0.5 rounded text-secondary font-semibold">ZK-OUA2000-0148</span>
+<span class="text-secondary font-medium">Location</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Villa Duplex contemporaine</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-sm text-secondary">location_on</span>
+<span>Ouaga 2000, Zone Ambassades</span>
+</p>
+<!-- Features -->
+<div class="grid grid-cols-2 gap-2 text-label-sm font-label-sm text-on-surface-variant mb-4 border-y border-surface-container py-2.5">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bed</span> 4 chambres</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bathtub</span> 3 salles de bain</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">pool</span> Piscine privée</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">park</span> Jardin arboré</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Loyer mensuel</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">450 000 <span class="font-label-md text-label-md font-normal text-on-surface-variant">FCFA</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-9 h-9 rounded-full border border-outline-variant hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" title="Ajouter aux favoris">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+<a class="px-4 py-2 rounded-full bg-secondary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors" href="#bien-1">
+                  Découvrir
+                </a>
+</div>
+</div>
+</div>
+</article>
+<!-- BIEN 2 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/50 hover:shadow-xl hover:border-secondary transition-all flex flex-col group">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An upscale modern apartment interior living room in Ouagadougou Zone du Bois, showcasing contemporary Sahelian aesthetic, polished tiled floors, air conditioner, elegant minimal wood furniture, large balcony overlooking calm green trees under gentle natural warm light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRx1Zn19wI734yOkO3mPhyK3Bec9_FEpYUMATazReK-ul3GsJ0N0BdFWTR8Bpx4FhZIf6naQAO0as5LQcEGSJCl6vtSYqPTe5Phrjw-jojhnLITbzieBViolzVLGMckAGUlNLGA4DlEnjydAPBYu6vTRdNilelq39ovyPNlE7qTfTvjnnnH4a6Ynp55WfMbyWzAQ_ACMi6RLmUn4SkHLJD-hldgUgO0qlQhuRWAfAomWEkOIBFO5vLgBbfTx98Curqzxp9dqzQyU5C"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary">
+<span class="material-symbols-outlined text-xs text-secondary-fixed">badge</span>
+<span>Agent vérifié</span>
+</span>
+</div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-primary font-bold shadow-sm">
+              Score 95/100
+            </div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mb-2">
+<span class="font-mono bg-surface-container px-2 py-0.5 rounded text-secondary font-semibold">ZK-ZOG-0092</span>
+<span class="text-secondary font-medium">Location</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Appartement F3 standing climatisé</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-sm text-secondary">location_on</span>
+<span>Zone du Bois / Zogona</span>
+</p>
+<div class="grid grid-cols-2 gap-2 text-label-sm font-label-sm text-on-surface-variant mb-4 border-y border-surface-container py-2.5">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bed</span> 3 chambres</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bathtub</span> 2 salles de bain</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bolt</span> Groupe secours</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">water_drop</span> Forage intégré</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Loyer mensuel</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">220 000 <span class="font-label-md text-label-md font-normal text-on-surface-variant">FCFA</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-9 h-9 rounded-full border border-outline-variant hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" title="Ajouter aux favoris">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+<a class="px-4 py-2 rounded-full bg-secondary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors" href="#bien-2">
+                  Découvrir
+                </a>
+</div>
+</div>
+</div>
+</article>
+<!-- BIEN 3 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/50 hover:shadow-xl hover:border-secondary transition-all flex flex-col group">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A brand new ground-floor villa in Gounghin Sud Burkina Faso with high boundary security walls, paved courtyard, elegant covered veranda, secure metallic gate, pristine white paint with terracotta decorative accents under clear Sahel blue sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk4gYIczy4lmF9aUvoUZQRuELb0vgHux6DmsxjXQnniLPQkqzbsRjDx5dRyxhQ5gPJZ9knEnu_s7ZOvLAJZK4gzifYD2haxwApptgHWUO1NdnIxGrEF-Hz1cUyLag1dBchzuCIQ4B76iGpzCteaonb6ZzzSZMupo6xCGTUeb4nB5i7V4g5qET87KPWi6Eld6NZ24xVqIF9ALFvtbDvw928SyY4X2IuFB4b4ecBVzDyYPTKDTvilJJLZuQDp2JDqdM_SmlLOz1wvkeX"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary">
+<span class="material-symbols-outlined text-xs text-secondary-fixed">gavel</span>
+<span>Certificat foncier validé</span>
+</span>
+</div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-primary font-bold shadow-sm">
+              Score 96/100
+            </div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mb-2">
+<span class="font-mono bg-surface-container px-2 py-0.5 rounded text-secondary font-semibold">ZK-GOU-0310</span>
+<span class="text-secondary font-medium">Location</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Villa neuve plain-pied</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-sm text-secondary">location_on</span>
+<span>Gounghin Sud, Secteur 09</span>
+</p>
+<div class="grid grid-cols-2 gap-2 text-label-sm font-label-sm text-on-surface-variant mb-4 border-y border-surface-container py-2.5">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bed</span> 3 chambres</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">chair</span> Salon 42 m²</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">fence</span> Cour privative</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">garage</span> Garage 2 vélos/auto</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Loyer mensuel</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">180 000 <span class="font-label-md text-label-md font-normal text-on-surface-variant">FCFA</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-9 h-9 rounded-full border border-outline-variant hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" title="Ajouter aux favoris">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+<a class="px-4 py-2 rounded-full bg-secondary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors" href="#bien-3">
+                  Découvrir
+                </a>
+</div>
+</div>
+</div>
+</article>
+<!-- BIEN 4 (Vente Terrain) -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/50 hover:shadow-xl hover:border-secondary transition-all flex flex-col group">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A clearly marked corner residential land plot in Bobo-Dioulasso Bindougousso with concrete cadastral survey boundary stones, red earth, nearby power line poles, clean surrounding paved road under warm Sahel sunset lighting with clear horizon." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDydAL2oNW4R7aCRu68VGYnE9KwkDV9DeyqrV2zgOn60VJZVoOZVREJNu2rJbUEtTpk2EptvC7UpfGTm78HQahzhiqtr_CtUJ6AEDo-DihD31WJQqejPrwulv5anJELOOh4uGo1TKI5PEljlfQdZh6-_a5dSxiOya3T50_8gADUvIGo43UevnHn5bGMab11wJmby3-MjoiWXGEXOhKcy6aRV_A5RBJtOlT_JH6LfgMQ8LGt0yAJ_hFpzwAZh_tcXtweo8GUtG0xuQpM"/>
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary">
+<span class="material-symbols-outlined text-xs text-secondary-fixed">verified</span>
+<span>Titre foncier notarié</span>
+</span>
+</div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-primary font-bold shadow-sm">
+              Score 99/100
+            </div>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mb-2">
+<span class="font-mono bg-surface-container px-2 py-0.5 rounded text-secondary font-semibold">ZK-BOBO-0054</span>
+<span class="text-tertiary-container font-semibold bg-secondary-fixed/40 px-2 py-0.5 rounded">Vente</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1 group-hover:text-secondary transition-colors">Parcelle d'angle viabilisée</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-sm text-secondary">location_on</span>
+<span>Bobo-Dioulasso, Bindougousso</span>
+</p>
+<div class="grid grid-cols-2 gap-2 text-label-sm font-label-sm text-on-surface-variant mb-4 border-y border-surface-container py-2.5">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">square_foot</span> 400 m² bornés</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">water</span> Raccord ONEA</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">bolt</span> Raccord SONABEL</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm">description</span> Titre Foncier</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Prix de vente net</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">14 500 000 <span class="font-label-md text-label-md font-normal text-on-surface-variant">FCFA</span></span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-9 h-9 rounded-full border border-outline-variant hover:border-secondary flex items-center justify-center text-on-surface-variant hover:text-error transition-colors" title="Ajouter aux favoris">
+<span class="material-symbols-outlined text-lg">favorite</span>
+</button>
+<a class="px-4 py-2 rounded-full bg-secondary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors" href="#bien-4">
+                  Découvrir
+                </a>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SECTION: COMMENT FONCTIONNE FASOZAKA
+       ========================================== -->
+<section class="py-20 max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<div class="font-label-md text-label-md text-secondary font-bold uppercase tracking-wider mb-2">Simplicité &amp; Rigueur</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Comment fonctionne FasoZaka</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Trois étapes limpides pour louer ou acheter en totale sécurité juridique.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+<!-- Decorative connective horizontal bar for desktop -->
+<div class="hidden md:block absolute top-1/4 left-1/6 right-1/6 h-0.5 bg-outline-variant -z-10"></div>
+<!-- Step 01 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/60 shadow-sm relative flex flex-col items-start">
+<div class="w-12 h-12 rounded-full bg-primary-container text-secondary-fixed font-headline-sm flex items-center justify-center mb-6 shadow-sm">
+          01
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Recherche géolocalisée et Code Zaka</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+          Parcourez les annonces avec localisation exacte au mètre près. Chaque bien dispose d'un identifiant cadastral unique consultable publiquement.
+        </p>
+<span class="mt-auto inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-base">pin_drop</span> Précision submétrique
+        </span>
+</div>
+<!-- Step 02 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-secondary shadow-md relative flex flex-col items-start ring-2 ring-secondary/20">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-primary font-headline-sm flex items-center justify-center mb-6 shadow-sm">
+          02
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Visite vidéo par agent à &lt; 300m</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+          Un agent accrédité présent dans la zone effectue une inspection visuelle en direct sur smartphone pour attester de l'état réel et des accès.
+        </p>
+<span class="mt-auto inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-base">verified</span> Agent certifié assermenté
+        </span>
+</div>
+<!-- Step 03 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/60 shadow-sm relative flex flex-col items-start">
+<div class="w-12 h-12 rounded-full bg-primary-container text-secondary-fixed font-headline-sm flex items-center justify-center mb-6 shadow-sm">
+          03
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Réservation sécurisée sous séquestre</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+          Payez votre caution ou acompte via Orange Money, Moov Money ou carte bancaire. L'argent n'est versé au propriétaire qu'après remise des clés.
+        </p>
+<span class="mt-auto inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-base">lock</span> Compte séquestre officiel
+        </span>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SECTION: ACTUALITÉS & DÉCRYPTAGES
+       ========================================== -->
+<section class="py-16 bg-surface-container-low border-t border-outline-variant/30" id="actualites">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<div class="text-secondary font-label-md text-label-md font-bold uppercase tracking-wider mb-1">Publications &amp; Décryptages</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Comprendre le foncier au Faso</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Analyses juridiques, guides pratiques et baromètres du marché.</p>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:text-secondary font-semibold group transition-colors" href="#toutes-actualites">
+<span>Toutes les actualités</span>
+<span class="material-symbols-outlined text-base group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Article 1 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/50 hover:shadow-lg transition-all flex flex-col group">
+<div class="aspect-video w-full overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Official cadastral documentation and digital tablet displaying GPS property borders in Burkina Faso, placed on a wooden office table alongside notary legal stamps and architectural site plans, captured in sharp institutional clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa_n6H0F_3u46241GmMGj9fx5xyfTtNipCgp148w_SUqnOBL646udn7-58qOng5_cohhv-zOWlAOWR6oEOFHncBryyVwIhkPfnDYbMKbf5KsWRgH4hYHU32u_7e6Ms2aSHyBU8MTrHasb6PqdP54QfCmcaVXhjJDJwaKultpDyFUM2OelZqp6pQGeNTuNSVFN5fue5yrtXELOt6dc2_o_VV6nfRLI_x4C_0lft31dsHm2QZeI0cE5La1iC-HdPSgoqcQ-vPFV6m8Zo"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary">Législation</span>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 text-label-sm font-label-sm text-on-surface-variant mb-2">
+<span>18 Fév 2025</span>
+<span>•</span>
+<span>5 min de lecture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors mb-3">
+                Réforme du cadastre au Burkina Faso : Ce que le Code Zaka change pour les locataires et propriétaires.
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Analyse des nouvelles dispositions ministérielles sur la numérisation des titres fonciers et la fin des litiges de double attribution parcellaire.
+              </p>
+</div>
+<div class="pt-4 mt-4 border-t border-surface-container flex items-center text-label-md font-label-md text-secondary font-semibold">
+<span>Lire le dossier complet</span>
+<span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Article 2 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/50 hover:shadow-lg transition-all flex flex-col group">
+<div class="aspect-video w-full overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Aerial drone photography of modern urban districts in Ouagadougou with wide avenues, growing infrastructure, residential complexes and lush trees under golden hour sunlight, highlighting real estate development." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7vo4IKH_i7DJdjQgcWnC52iydrWOkwaqhJyZMvOf7Cf00F90r-UAkv5u1Tcumj807h2VZfbH73DLwyRgozcF_Nd6rNqiCy3NHmAxqhVxu_069gywBbizV7DjqVbDaR5WPWF-vOdajMWY8zr2xhR161zuIfuMviFtjniSOgHRoN7SF4FF_5R0PN--r51yO3Y07uNBwHDakvgiFNiAOayFsFp9MuLF7W572GVZrWKXNTS9C9S_aQp1cHs0hE21bSZDRG6SK4vSUxy8q"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary">Investissement</span>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 text-label-sm font-label-sm text-on-surface-variant mb-2">
+<span>12 Fév 2025</span>
+<span>•</span>
+<span>7 min de lecture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors mb-3">
+                Guide 2025 de l'investissement locatif à Ouagadougou : Les quartiers en plein essor.
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Rendements locatifs, attractivité de Ouaga 2000, Bassinko et Karpala : où placer son épargne en toute sécurité foncière.
+              </p>
+</div>
+<div class="pt-4 mt-4 border-t border-surface-container flex items-center text-label-md font-label-md text-secondary font-semibold">
+<span>Lire le dossier complet</span>
+<span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Article 3 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/50 hover:shadow-lg transition-all flex flex-col group">
+<div class="aspect-video w-full overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Professional land surveyors in Bobo-Dioulasso wearing reflective vests, operating modern electronic total station surveying theodolite on an open boundary plot under Sahel sunlight with crisp engineering precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAljzvo-GDfynUE9DLxKTpd5aahYhX8SQe3Hs5uRZK1DecBo-MRQ1rkyerw7DlVseXT6F4bP5e2P04WASBRpJvUA26xU2JzujpFYO9MsKrSmgyf65OLLn8LRFVvGAjwSIe-jy6ZfSmsMDqTChaHqHqKsFjvGKZNeLV--xNUxAW_ZzbH1BFZRrbV9eJBkOama-N4FaI95Zr6amHvarDY6JjsY1tWKiAGWuhB-ddn3GGPno7Vfx0msPYr4j_O59XRE0qNprwa4IEW3ekj"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary">Guide Sécurité</span>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 text-label-sm font-label-sm text-on-surface-variant mb-2">
+<span>05 Fév 2025</span>
+<span>•</span>
+<span>4 min de lecture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors mb-3">
+                Comment sécuriser l'achat d'un terrain à Bobo-Dioulasso sans intermédiaire frauduleux.
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                La check-list indispensable pour vérifier le permis d'occuper, la régularité notariale et le bornage effectif de votre future parcelle.
+              </p>
+</div>
+<div class="pt-4 mt-4 border-t border-surface-container flex items-center text-label-md font-label-md text-secondary font-semibold">
+<span>Lire le dossier complet</span>
+<span class="material-symbols-outlined text-sm ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       LEAD CAPTURE BANNER / ALERTES PERSONNALISÉES
+       ========================================== -->
+<section class="py-16 max-w-7xl mx-auto px-gutter">
+<div class="bg-primary-container text-on-primary rounded-3xl p-8 sm:p-12 relative overflow-hidden shadow-xl topo-pattern">
+<div class="max-w-3xl relative z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/20 text-secondary-fixed text-label-sm font-label-sm mb-4">
+<span class="material-symbols-outlined text-sm">notifications_active</span>
+<span>Alertes Immobilières Prioritaires</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-primary mb-3">
+          Ne manquez aucune opportunité certifiée à Ouagadougou et Bobo
+        </h2>
+<p class="font-body-md text-body-md text-surface-variant mb-8 max-w-2xl">
+          Recevez en direct par notification WhatsApp ou e-mail les nouvelles annonces inspectées et conformes avant leur diffusion publique.
+        </p>
+<!-- Formulaire de capture épuré -->
+<form class="space-y-4" onsubmit="event.preventDefault(); alert('Alerte enregistrée avec succès sur FasoZaka !');">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div>
+<input class="w-full h-12 px-4 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/70 border-none font-body-sm text-body-sm focus:ring-2 focus:ring-secondary-fixed" placeholder="Votre adresse e-mail" required="" type="email"/>
+</div>
+<div>
+<input class="w-full h-12 px-4 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/70 border-none font-body-sm text-body-sm focus:ring-2 focus:ring-secondary-fixed" placeholder="WhatsApp (+226 XX XX XX XX)" required="" type="tel"/>
+</div>
+<div>
+<select class="w-full h-12 px-4 rounded-xl bg-surface-container-lowest text-on-surface border-none font-body-sm text-body-sm focus:ring-2 focus:ring-secondary-fixed">
+<option>Quartier prioritaire...</option>
+<option>Ouaga 2000</option>
+<option>Zone du Bois / Zogona</option>
+<option>Koulouba / Centre-ville</option>
+<option>Gounghin / Kalgondé</option>
+<option>Bobo-Dioulasso (Tout quartier)</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-2">
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-secondary-fixed text-primary font-label-lg text-label-lg font-bold hover:bg-secondary-fixed-dim transition-all shadow-md active:scale-[0.98]" type="submit">
+              Créer mon alerte gratuite
+            </button>
+<p class="font-label-sm text-label-sm text-surface-variant/80">
+              Conformité Loi N°001-2021/AN sur la protection des données au Burkina Faso. Désinscription en 1 clic.
+            </p>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SHARED COMPONENT: Footer (Exact JSON Binding)
+       ========================================== -->
+<footer class="bg-primary-container dark:bg-surface-container-lowest docked full-width bottom border-t border-outline dark:border-outline-variant flat no shadows">
+<div class="w-full py-16 px-gutter max-w-7xl mx-auto">
+<!-- Top Grid Section of Footer -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-10 mb-12">
+<!-- Brand column -->
+<div class="md:col-span-2 space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-secondary-fixed flex items-center justify-center text-primary-container font-bold">
+<span class="material-symbols-outlined">roofing</span>
+</div>
+<span class="font-headline-lg text-headline-lg text-on-primary dark:text-on-surface font-extrabold">FasoZaka</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-variant max-w-sm leading-relaxed">
+            Tiers de confiance immobilier et cadastral souverain au Burkina Faso. Sécurisation intégrale de l'habitat, vérification des titres et séquestre bancaire garanti.
+          </p>
+<div class="text-label-sm font-label-sm text-secondary-fixed space-y-1">
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">location_city</span>
+<span>Avenue Kwame N'Krumah, Ouagadougou, Burkina Faso</span>
+</p>
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">call</span>
+<span>+226 25 30 XX XX / +226 70 XX XX XX</span>
+</p>
+</div>
+</div>
+<!-- Links column 1: Solutions -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-primary mb-4">Liens Rapides</h4>
+<ul class="space-y-2.5">
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#catalogue">Catalogue</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#carte">Carte des loyers</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#proprietaires">Services aux propriétaires</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#tarifs">Tarifs de certification</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#notaires">Espace notaires</a></li>
+</ul>
+</div>
+<!-- Links column 2: Villes & Pôles -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-primary mb-4">Pôles Couverts</h4>
+<ul class="space-y-2.5">
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#">Ouagadougou &amp; Périphérie</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#">Bobo-Dioulasso Grand Centre</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#">Koudougou Pôle Ouest</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#">Pôles d'extension rurale</a></li>
+</ul>
+</div>
+<!-- Links column 3: Exact JSON Institution Links -->
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-primary mb-4">Institutionnel</h4>
+<ul class="space-y-2.5">
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#cadastre">Cadastre National</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#sequestre">Sécurité &amp; Séquestre</a></li>
+<li><a class="text-secondary-fixed dark:text-secondary font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#verification">Vérification Code Zaka</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#cgu">Conditions Générales</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#mentions">Mentions Légales</a></li>
+<li><a class="text-on-primary-container dark:text-on-surface-variant font-label-md text-label-md hover:text-secondary-fixed-dim dark:hover:text-primary transition-colors duration-150" href="#contact">Contact Ouagadougou</a></li>
+</ul>
+</div>
+</div>
+<!-- Legal Divider and Copyright -->
+<div class="pt-8 border-t border-secondary-container/20 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+<p class="font-body-sm text-body-sm text-surface-variant">
+          © 2025 FasoZaka Cadastre &amp; Immobilier Burkina Faso. Tous droits réservés. Plateforme certifiée conforme aux normes foncières nationales.
+        </p>
+<div class="flex items-center gap-4 text-label-sm font-label-sm text-secondary-fixed">
+<span class="inline-flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span> Serveurs Sécurisés Ouagadougou
+          </span>
+<span>•</span>
+<span>SSL 256-bit</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Micro-interaction JS for Low-Data Toggle simulation -->
+<script>
+    const dataSaverBtn = document.getElementById('data-saver-btn');
+    if (dataSaverBtn) {
+      dataSaverBtn.addEventListener('click', () => {
+        dataSaverBtn.classList.toggle('bg-secondary-fixed');
+        dataSaverBtn.classList.toggle('text-primary');
+        const isActive = dataSaverBtn.classList.contains('bg-secondary-fixed');
+        if (isActive) {
+          alert('Mode Données Réduites activé : Les aperçus vidéo haute résolution sont mis en pause pour économiser votre forfait mobile.');
+        } else {
+          alert('Mode normal rétabli.');
+        }
+      });
+    }
+  </script>
+</body></html>
